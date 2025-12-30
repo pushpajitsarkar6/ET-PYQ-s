@@ -1,0 +1,6 @@
+⭐ SUPER SIMPLE SUMMARY
+Method -	Meaning
+join() -	Wait for another thread to finish
+sleep() -	Pause for a certain time
+wait() -	Wait for a signal (and releases lock)
+lock()/synchronized -	Control access so only one thread at a time

@@ -1,0 +1,115 @@
+Here are all the video titles from the "Java Tutorial For beginners" playlist by Telusko:
+(https://www.youtube.com/playlist?list=PLsyeobzWxl7pe_IiTfNyr55kwJPWbgxB5)
+
+1. #1 Java Introduction
+2. #2 Java Development Kit (JDK) Setup
+3. #3 First Code in Java
+4. New AI-Powered DevOps with AWS Live Course V2
+5. #4 How Java Works
+6. #5 Variables in Java
+7. #6 Data types in Java
+8. #7 Literal in Java
+9. #8 Type Conversion in Java
+10. #9 Arithmetic Operators in Java
+11. Premium Java and spring boot Courses
+12. #10 Relational Operators in Java
+13. #11 Logical Operators in Java
+14. #12 If else in Java
+15. #13 If Else If in Java
+16. #14 Ternary Operator in Java
+17. #15 Switch Statement in Java
+18. What's new in Java Switch | Switch Statement and Expression
+19. #16 Need For Loop in Java
+20. #17 While Loop in Java
+21. #18 Do While Loop in Java
+22. #19 For Loop in Java
+23. #20 Which Loop To Use in java
+24. #21 Class And Object Theory in Java
+25. #22 Class and Object Practical in Java
+26. #23 JDK JRE JVM in Java
+27. #24 Methods in Java
+28. #25 Method Overloading in Java
+29. #26 Stack And Heap in Java
+30. #27 Need of an Array in Java
+31. #28 Creation of Array in Java
+32. #29 Multi Dimensional Array in Java
+33. #30 jagged and 3D Array in Java
+34. #31 Drawbacks of Array in Java
+35. #32 Array of Objects in Java
+36. #33 Enhanced for Loop in Java
+37. #34 What is String in Java
+38. #35 Mutable vs Immutable String in Java
+39. #36 StringBuffer and StringBuilder in Java
+40. #37 Static Variable in Java
+41. #38 Static Method in Java
+42. #39 Static Block in java
+43. #40 Encapsulation in Java
+44. #41 Getters and Setters in Java
+45. #42 This keyword in Java
+46. #43 Constructor in Java
+47. #44 Default vs Parameterized Constructor in Java
+48. #45 Naming Convention in Java
+49. #46 Anonymous Object in java
+50. #47 Need of Inheritance in Java
+51. #48 What is Inheritance in Java
+52. #49 Single and Multilevel inheritance in java
+53. #50 Multiple Inheritance in Java
+54. #51 This and Super Method in Java
+55. #52 Method Overriding in Java
+56. #53 Packages in Java
+57. #54 Access Modifiers in Java
+58. #55 Polymorphism in Java
+59. #56 Dynamic Method Dispatch in Java
+60. #57 Final keyword in java
+61. #58 Object Class equals toString hashcode in Java
+62. #59 Upcasting and Downcasting in Java
+63. #60 Wrapper Class in Java
+64. #61 Abstract Keyword in Java
+65. #62 Inner Class in Java
+66. #63 Anonymous Inner Class in Java
+67. #64 Abstract and Anonymous Inner Class
+68. #65 What is Interface in Java
+69. #66 Need of Interface in Java
+70. #67 More on Interfaces in Java
+71. #68 What is Enum in Java
+72. #69 Enum if and Switch in Java
+73. #70 Enum Class in Java
+74. #71 What is Annotation in Java
+75. #72 Types of Interface in Java
+76. #73 Functional Interface New in Java
+77. #74 Lambda Expression in Java
+78. #75 Lambda Expression with return
+79. #76 What is Exception in Java
+80. #77 Exception Handling Using try catch in Java
+81. #78 Try with Multiple Catch in Java
+82. #79 Exception Hierarchy in Java
+83. #80 Exception throw keyword in Java
+84. #81 Custom Exception in Java
+85. #82 Ducking Exception using throws in Java
+86. #83 User Input using BufferedReader and Scanner in Java
+87. #84 try with resources in Java
+88. #85 Threads in Java
+89. #86 Multiple Threads in Java
+90. #87 Thread Priority and Sleep in Java
+91. #88 Runnable vs Thread in Java
+92. #89 Race Condition in Java
+93. #90 Thread States in Java
+94. #91 Collection API in Java
+95. #92 ArrayList in Java
+96. #93 Set in Java
+97. #94 Map in Java
+98. #95 Comparator vs Comparable in Java
+99. #96 Need of Stream API in Java
+100. #97 forEach Method in Java
+101. #98 Stream API in Java
+102. #99 Map Filter Reduce Sorted in Java
+103. Big Update for Java Learners and Trainers | JDK 21
+104. Var in Java | New Java 10 Feature
+105. Sealed Classes in Java | Java 17 features
+106. Record Classes in Java | Java 17 features
+107. JUnit 5 Tutorial by Hyder Abbas
+
+
+
+
+Wrapper
